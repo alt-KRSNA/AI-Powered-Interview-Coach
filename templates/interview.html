@@ -1,0 +1,11 @@
+<h3>Question {{ qno }}/10</h3>
+<p>{{ question }}</p>
+
+<form method="post" enctype="multipart/form-data">
+  <textarea name="answer"></textarea>
+  {% if qtype == "coding" %}
+  <textarea name="code" placeholder="Code"></textarea>
+  {% endif %}
+  <input type="file" name="audio">
+  <button>Submit</button>
+</form>

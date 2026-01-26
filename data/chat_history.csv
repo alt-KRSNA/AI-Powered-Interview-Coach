@@ -1,0 +1,76 @@
+2026-01-26 17:09:04.882561,a796eeaf,Krishna Dhikale,ISBM COE,ML Engineer,1,theory,"""Can you describe a machine learning project you've worked on in the past, from data preparation to model deployment, and share the key challenges you faced and how you addressed them?""",NA,,5,"('NA', ""I'd be happy to share a machine learning project I worked on, and the challenges I encountered during its development. The project involved building a sentiment analysis model using a dataset of customer feedback from an e-commerce platform. The goal was to automatically classify feedback as positive, neutral, or negative based on text.\n\nFirst, I preprocessed the data by cleaning it, removing stopwords, stemming, and lemmatizing the text. I also encoded the text as numerical vectors using techniques like CountVectorizer and TfidfVectorizer.\n\nNext, I explored various machine learning algorithms like Naive Bayes, Logistic Regression, and Support Vector Machines (SVM) to find the best performing one for this task. I used scikit-learn library to perform model selection and evaluation using metrics like accuracy, precision, recall, and F1 score. SVM performed the best, achieving an accuracy of 0.85.\n\nOne of the challenges I encountered during this project was handling the unbalanced class distribution, where the negative feedback data was significantly larger than positive and neutral feedback data. To address this, I used techniques like oversampling, undersampling, and SMOTE (Synthetic Minority Over-sampling Technique) to balance the classes.\n\nAnother challenge was handling the large size of the dataset, which required efficient data processing and model training. To handle this, I used techniques like parallel processing and batching data to improve overall performance.\n\nI then deployed the model using Flask, a lightweight web framework, to create a REST API. Customers could now send their feedback, and the API would return the corresponding sentiment label and confidence score. The API was integrated with the e-commerce platform, allowing the business to quickly analyze and respond to customer feedback.\n\nIn summary, the project involved data preprocessing, model selection, performance optimization, and deployment. Some challenges included handling unbalanced class distribution, large dataset size, and model deployment. Techniques like SVM, oversampling, parallel processing, and Flask were used to overcome these challenges."")"
+2026-01-26 17:22:31.960661,Krishna Dhikale,ISBM COE,ML Engineer,1,theory,"What is the difference between supervised and unsupervised learning, and can you give an example of a use case for each?",,,0,Candidate did not attempt the question.
+2026-01-26 17:22:54.077587,Krishna Dhikale,ISBM COE,ML Engineer,2,coding,"Question:
+
+Given a dataset of customer information and historical purchase records, design and build a machine learning model to predict the probability of a customer making a purchase in the next month based on their demographic information and past purchasing behavior.
+
+Constraints:
+- The dataset must be preprocessed and cleaned prior to building the model.
+- The model should be able to handle a large number of features and handle multi-class classification.
+- You should explain your feature engineering process and the reasoning behind your feature selection.
+- Provide an evaluation metric for the model's performance and interpret the results.
+- Discuss any potential challenges or limitations of the model and propose possible solutions.
+
+Expectations:
+- The model should be built using a popular machine learning library (such as scikit-learn or TensorFlow) and written in Python or R.
+- The code should be well-documented and easily understandable by other data scientists.
+- The model should be scalable and able to handle new data efficiently.
+- The solution should be presented with clear and concise explanations of the steps taken and the results obtained.",,,0,Candidate did not attempt the question.
+2026-01-26 17:23:16.557761,Krishna Dhikale,ISBM COE,ML Engineer,3,theory,"What is the difference between supervised and unsupervised learning, and can you provide an example of a problem that can be solved using each approach?",,,0,Candidate did not attempt the question.
+2026-01-26 17:23:48.668821,Krishna Dhikale,ISBM COE,ML Engineer,4,coding,"Question: given a large dataset of images, write a Python function to apply data augmentation techniques such as rotation, flipping, and zooming to the images, ensuring that the function returns a tensor with the same shape and datatype as the original image tensor.
+
+Constraints:
+- The function should accept as input a NumPy array representing a single image, with dimensions H x W x C.
+- The function should use popular deep learning libraries like TensorFlow or PIL to apply the data augmentation techniques.
+- The function should return a NumPy array or a TensorFlow tensor with the same shape and datatype as the input image.
+- The function should apply random rotations between -15 and 15 degrees, horizontal flips with a probability of 0.5, and random zooming with a maximum magnification factor of 1.1.
+
+Expectations:
+- The function should effectively apply the specified data augmentation techniques to the input image and return the augmented image as an output.
+- The function should maintain the original image's aspect ratio when applying the data augmentation techniques.
+- The function should be efficient and able to process a large number of images within a reasonable time frame.
+- The function should be well-documented with clear input and output descriptions and an explanation of the data augmentation techniques used.",dont know,Dont know,2,Candidate explicitly stated lack of knowledge.
+2026-01-26 17:24:44.191545,Krishna Dhikale,ISBM COE,ML Engineer,5,theory,"What's the difference between supervised and unsupervised learning, and can you provide an example of a use case for each?",Dont know,,2,Candidate explicitly stated lack of knowledge.
+2026-01-26 17:25:42.610823,Krishna Dhikale,ISBM COE,ML Engineer,6,coding,"Question: ""Given a dataset of customer information and historical purchases, design and build a machine learning model to predict customer churn. The model should be able to identify customers with a high probability of leaving the service and provide explanations for the predictions.
+
+Constraints:
+- The model should be trained and tested on the provided dataset, which contains columns for customer demographics (age, gender, location), purchase history (total amount spent, frequency of purchases), and account information (account age, contract type).
+- The dataset can be preprocessed and cleaned as needed, but all data manipulation should be documented.
+- The model's accuracy should be evaluated using common metrics such as precision, recall, and F1 score.
+- The model should be able to provide explanations for the predictions, such as which features contribute the most to the churn prediction.
+
+Expectations:
+- The model should be designed and implemented using popular machine learning libraries such as scikit-learn or TensorFlow.
+- The code should be well-documented and easy to understand for other data scientists and engineers.
+- The model should be scalable and efficient, capable of handling large datasets and providing fast predictions.
+- The model should be able to handle new data and make predictions on it in real-time or near real-time.
+- The model should be able to integrate with existing systems and APIs for seamless deployment and use.
+
+Note: Feel free to adjust the specific dataset, problem statement, or evaluation metrics based on the company or specific role requirements.",Dont know,Dont know,2,Candidate explicitly stated lack of knowledge.
+2026-01-26 17:26:05.367364,Krishna Dhikale,ISBM COE,ML Engineer,7,theory,"""Can you explain how you would design and implement a recommendation system using matrix factorization techniques?""",,,0,Candidate did not attempt the question.
+2026-01-26 17:27:53.731215,Krishna Dhikale,ISBM COE,ML Engineer,8,coding,"Question: ""Given a dataset containing customer information and historical purchase data, design and build an machine learning model to predict customer churn. The model should be able to identify customers who are likely to cancel their subscriptions in the next 6 months with at least 80% accuracy. The dataset includes features such as: age, gender, number of purchases, total spending, time since last purchase, and subscription plan type. You may use any supervised learning algorithm of your choice, but make sure to preprocess the data, split it into training and testing sets, and document the steps you took to build, evaluate and tune your model.""
+
+Constraints:
+- The model should be built using Python.
+- The dataset must be loaded using Pandas library.
+- The model should be evaluated using accuracy, precision, recall, and F1-score.
+- The model should be able to handle categorical variables using one-hot encoding or other appropriate methods.
+- The model should be able to handle missing values using imputation techniques.
+- The code should be documented using Jupyter Notebook or Google Colab.
+- The model should be able to handle new data in real time, i.e., be able to make predictions on new customer data.
+- The model should be able to handle batch data as well, i.e., be able to process large datasets and return predictions in a batch.",,,0,Candidate did not attempt the question.
+2026-01-26 17:28:10.460552,Krishna Dhikale,ISBM COE,ML Engineer,9,theory,"What's the difference between supervised and unsupervised learning, and can you provide an example of each inPython?",,,0,Candidate did not attempt the question.
+2026-01-26 17:28:35.794487,Krishna Dhikale,ISBM COE,ML Engineer,10,coding,"Question: Building a Recommendation System
+
+Constraints and Expectations:
+
+1. You will be given a dataset containing user IDs, item IDs, and user ratings for a set of interactions. The dataset should have at least 100,000 rows and 10,000 unique user IDs and item IDs.
+2. Your task is to build a recommendation system using Matrix Factorization or Deep Learning techniques. You can use any popular library such as Surprise, LightFM, or TensorFlow Recommenders for implementation.
+3. Implement a model that can recommend top N items (N=5) for a given user ID. Your recommendation system should be able to handle queries efficiently.
+4. Evaluate the performance of your model using metrics like RMSE, MAE, and Precision@K. Provide an explanation of the results.
+5. Preprocess and prepare data as necessary (data cleaning, missing value imputation, and feature engineering) before implementing the model.
+6. Write clean and readable code. Make sure that the code is easy to understand and can be modified/extended as needed.
+7. Document your approach, assumptions, and thought process throughout the solution.
+8. Provide a brief presentation (5-10 minutes) explaining your solution, model, and evaluation results to the interview panel.
+9. Be prepared to answer questions about the assumptions made in your model, potential improvements, and scalability of your recommendation system.
+10. Make sure you have a working implementation and are prepared to demonstrate it during the interview.",,,0,Candidate did not attempt the question.
